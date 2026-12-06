@@ -24,7 +24,7 @@
 <table>
   <tr>
     <td width="65%">
-      <h3>🎵 <a href="https://mooziac.threeten.site">Mooziac</a> — Native macOS Audio Player</h3>
+      <h3>🎵 <a href="https://mooziac.pages.dev">Mooziac</a> — Native macOS Audio Player</h3>
       <p>
         A lightweight, distraction-free YouTube Music and local audio player for macOS. Built with native AppKit and custom audio engines, featuring a floating Dynamic Island overlay, real-time waveform visualizers, trackpad edge-scroll volume engine, and synced karaoke lyrics.
       </p>
