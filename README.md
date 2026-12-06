@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Dynamic Animated SVG Header Banner -->
-  <a href="https://threeten.site">
+  <a href="https://selfset.pages.dev">
     <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=28&duration=3000&pause=1000&color=F5F7FA&center=true&vCenter=true&multiline=false&width=800&height=70&lines=Hi%2C+I'm+Harsh+Shirke+%E2%9C%A8;Building+Native+macOS+Apps+%26+AI+Systems;Founder+at+ThreeTen+%E2%80%A2+Creator+of+Mooziac" alt="Harsh Shirke Typing Banner" />
   </a>
 
@@ -10,7 +10,7 @@
   </p>
 
   <p align="center">
-    <a href="https://threeten.site"><img src="https://img.shields.io/badge/Website-threeten.site-0d1117?style=for-the-badge&logo=safari&logoColor=007AFF" alt="Website" /></a>
+    <a href="https://selfset.pages.dev"><img src="https://img.shields.io/badge/Website-mooziac.pages.dev-0d1117?style=for-the-badge&logo=safari&logoColor=007AFF" alt="Website" /></a>
     <a href="https://www.linkedin.com/in/harsh-shirke-3a4491116/"><img src="https://img.shields.io/badge/LinkedIn-Harsh%20Shirke-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
     <a href="mailto:harshshirke0@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20Touch-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
   </p>
