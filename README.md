@@ -35,7 +35,7 @@
         <img src="https://img.shields.io/badge/Downloads-200%2B-FF2D55?style=flat-square" alt="Downloads" />
       </p>
       <p>
-        🔗 <strong>Explore:</strong> <a href="https://mooziac.threeten.site">Live Website</a> • <a href="https://github.com/shirkeharsh/mooziac">Source Code</a> • <a href="https://github.com/shirkeharsh/mooziac/releases/latest">Download (.dmg)</a>
+        🔗 <strong>Explore:</strong> <a href="https://mooziac.pages.dev">Live Website</a> • <a href="https://github.com/shirkeharsh/mooziac">Source Code</a> • <a href="https://github.com/shirkeharsh/mooziac/releases/latest">Download (.dmg)</a>
       </p>
     </td>
     <td width="35%" align="center">
