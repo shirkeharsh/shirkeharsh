@@ -39,7 +39,7 @@
       </p>
     </td>
     <td width="35%" align="center">
-      <a href="https://mooziac.threeten.site">
+      <a href="https://mooziac.pages.dev">
         <img src="https://mooziac.threeten.site/assets/launch_transparent.png" width="180" alt="Mooziac Icon" />
       </a>
     </td>
